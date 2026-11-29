@@ -1,6 +1,6 @@
 # knot-mutation-certificates
 
-This is a supplement for the paper "Table of mutant knots with at most 16 crossings".
+This is a supplement for the paper "Table of mutant knots with at most 16 crossings" (an arXiv link will be available soon).
 
 The data produced by this code is available at [knot_mutations](https://github.com/Shakugannotorch/knot_mutations).
 
